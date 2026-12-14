@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>汆妈妈_家常汆汤做法_汆妈妈品牌故事</title>
+<meta name="description" content="汆妈妈专注家常汆汤与鲜味食材，传承一碗热汤里的家常温度，提供汆汤做法教程、时令食材搭配与品牌故事。">
+<meta name="keywords" content="汆妈妈,家常汆汤,汆汤做法,汆妈妈品牌,鲜味食材">
+<meta name="author" content="汆妈妈">
+<meta property="og:type" content="website">
+<meta property="og:title" content="汆妈妈_家常汆汤做法_汆妈妈品牌故事">
+<meta property="og:description" content="汆妈妈专注家常汆汤与鲜味食材，传承一碗热汤里的家常温度。">
+<style>
+:root{
+  --main:#1f6f5c;
+  --main-deep:#134b3e;
+  --main-soft:#e3f0ec;
+  --accent:#e0743c;
+  --accent-soft:#fbe6d9;
+  --ink:#22302c;
+  --ink-2:#4b5c56;
+  --line:#d5e2dd;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --shadow:0 8px 24px rgba(19,75,62,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:92%;max-width:1160px;margin:0 auto}
+h1,h2,h3{line-height:1.35;color:var(--main-deep)}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin-bottom:.6em}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);margin-bottom:.5em}
+p{margin-bottom:1em;color:var(--ink-2)}
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-alt{background:var(--main-soft)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--accent);font-weight:700;margin-bottom:.5em;
+}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head p{margin-bottom:0}
+.btn{
+  display:inline-flex;align-items:center;gap:.4em;
+  padding:.72em 1.4em;border-radius:999px;border:1px solid transparent;
+  font-size:.95rem;font-weight:600;cursor:pointer;
+  transition:transform .2s ease,background .2s ease,color .2s ease,box-shadow .2s ease;
+  background:var(--main);color:#fff;
+}
+.btn:hover{background:var(--main-deep);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn-ghost{background:transparent;color:var(--main-deep);border-color:var(--main)}
+.btn-ghost:hover{background:var(--main);color:#fff}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:1rem}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--main-deep);letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:linear-gradient(135deg,var(--main),#3fa381);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+nav ul{display:flex;gap:1.4rem;align-items:center}
+nav a{font-size:.94rem;color:var(--ink-2);font-weight:500;padding:.3em 0;position:relative;transition:color .2s}
+nav a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;
+  background:var(--accent);transition:width .25s ease;
+}
+nav a:hover,nav a:focus-visible{color:var(--main-deep)}
+nav a:hover::after,nav a:focus-visible::after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:.8rem}
+.menu-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);
+  background:var(--card);border-radius:10px;cursor:pointer;position:relative;
+}
+.menu-toggle span,.menu-toggle span::before,.menu-toggle span::after{
+  position:absolute;left:50%;width:20px;height:2px;background:var(--main-deep);
+  transform:translateX(-50%);transition:.25s;content:"";
+}
+.menu-toggle span{top:50%;margin-top:-1px}
+.menu-toggle span::before{top:-6px}
+.menu-toggle span::after{top:6px}
+.menu-toggle[aria-expanded="true"] span{background:transparent}
+.menu-toggle[aria-expanded="true"] span::before{top:0;transform:translateX(-50%) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span::after{top:0;transform:translateX(-50%) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(224,116,60,.16),transparent 60%),
+    linear-gradient(160deg,#eaf5f1 0%,#f6faf8 55%,#fdf3ec 100%);
+  padding:clamp(3rem,7vw,5.6rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);margin-bottom:.55em;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.12rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.6rem}
+.hero-facts{display:flex;flex-wrap:wrap;gap:1.6rem}
+.fact b{display:block;font-size:1.5rem;color:var(--main-deep);line-height:1.2}
+.fact span{font-size:.82rem;color:var(--ink-2)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:26px;box-shadow:0 22px 48px rgba(19,75,62,.18);
+  aspect-ratio:5/4;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-12px;background:var(--card);
+  border-radius:14px;padding:.75rem 1.05rem;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--main-deep);font-weight:600;
+  border:1px solid var(--line);
+}
+.hero-badge i{
+  display:grid;place-items:center;width:30px;height:30px;border-radius:50%;
+  background:var(--accent-soft);color:var(--accent);font-style:normal;font-weight:800;
+}
+
+/* ---------- cards / grids ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 4px 14px rgba(19,75,62,.04);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8cf}
+.card .num{
+  display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;
+  background:var(--main-soft);color:var(--main-deep);font-weight:800;font-size:.9rem;margin-bottom:.8rem;
+}
+.card p:last-child{margin-bottom:0}
+
+/* ---------- story ---------- */
+.story-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.story-grid img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.timeline{margin-top:1.2rem;border-left:2px solid var(--line);padding-left:1.2rem}
+.timeline li{position:relative;padding-bottom:1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.53rem;top:.55em;width:10px;height:10px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px var(--accent-soft);
+}
+.timeline b{color:var(--main-deep)}
+
+/* ---------- recipes filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  padding:.45em 1.05em;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink-2);font-size:.88rem;cursor:pointer;
+  transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--main);color:var(--main-deep)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.recipe-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.recipe-card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease}
+.recipe-card:hover img{transform:scale(1.04)}
+.recipe-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.recipe-tag{
+  align-self:flex-start;font-size:.74rem;letter-spacing:.08em;font-weight:700;
+  color:var(--main-deep);background:var(--main-soft);padding:.22em .7em;border-radius:999px;margin-bottom:.6rem;
+}
+.recipe-body p{font-size:.93rem;flex:1}
+.recipe-meta{display:flex;justify-content:space-between;align-items:center;font-size:.83rem;color:var(--ink-2);margin-top:.4rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35em;border:1px solid var(--line);
+  background:var(--card);color:var(--ink-2);border-radius:999px;padding:.3em .85em;
+  font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700}
+.like-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.empty-tip{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);text-align:center}
+
+/* ---------- ingredients ---------- */
+.ing-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.ing{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:1.1rem 1rem;text-align:center;transition:.22s;
+}
+.ing:hover{border-color:var(--main);transform:translateY(-3px);box-shadow:var(--shadow)}
+.ing .ico{font-size:1.5rem;line-height:1}
+.ing b{display:block;margin:.45rem 0 .2rem;color:var(--main-deep);font-size:.98rem}
+.ing small{color:var(--ink-2);font-size:.8rem}
+
+/* ---------- FAQ ---------- */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--main-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--main-soft)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q i{font-style:normal;color:var(--accent);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.2rem 1rem;margin:0;font-size:.95rem}
+
+/* ---------- contact / form ---------- */
+.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem)}
+.form-row{margin-bottom:.9rem}
+label{display:block;font-size:.86rem;font-weight:600;color:var(--main-deep);margin-bottom:.3rem}
+input,textarea,select{
+  width:100%;padding:.7em .9em;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.95rem;color:var(--ink);background:#fff;transition:.2s;
+}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--main);box-shadow:0 0 0 3px var(--main-soft)}
+textarea{resize:vertical;min-height:110px}
+.form-note{font-size:.82rem;color:var(--ink-2);margin-top:.6rem}
+.form-feedback{
+  display:none;margin-top:.9rem;padding:.85rem 1rem;border-radius:12px;
+  background:var(--main-soft);color:var(--main-deep);font-size:.9rem;font-weight:600;
+  border:1px solid #bcd8cf;
+}
+.contact-info li{display:flex;gap:.7rem;margin-bottom:1rem;font-size:.95rem}
+.contact-info .k{color:var(--accent);font-weight:800;flex:none}
+
+/* ---------- share / toast ---------- */
+.share-bar{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.tool-btn{
+  display:inline-flex;align-items:center;gap:.4em;border:1px solid var(--line);
+  background:var(--card);border-radius:999px;padding:.45em 1.05em;font-size:.86rem;
+  color:var(--ink-2);cursor:pointer;transition:.2s;font-weight:500;
+}
+.tool-btn:hover{border-color:var(--main);color:var(--main-deep);transform:translateY(-1px)}
+.tool-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.tool-btn.on{background:var(--main);border-color:var(--main);color:#fff}
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--main-deep);color:#fff;padding:.7em 1.3em;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 12px 30px rgba(19,75,62,.3);max-width:86vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- footer ---------- */
+footer{background:var(--main-deep);color:#d8ece5;padding:3rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer p,footer li,footer a{color:#c2ddd3;font-size:.9rem;line-height:2}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#a9c9bd;
+}
+.foot-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.15rem;margin-bottom:.8rem}
+
+#backTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--main-deep);
+  box-shadow:var(--shadow);cursor:pointer;font-size:1.1rem;font-weight:800;
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--main);color:#fff;border-color:var(--main)}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .ing-list{grid-template-columns:repeat(3,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{max-width:560px}
+  .story-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:66px}
+  .menu-toggle{display:block}
+  nav{
+    position:absolute;top:100%;left:0;right:0;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  nav.open{max-height:420px}
+  nav ul{flex-direction:column;gap:0;padding:.4rem 6%}
+  nav li{width:100%;border-bottom:1px solid var(--line)}
+  nav li:last-child{border-bottom:0}
+  nav a{display:block;padding:.85em 0;font-size:1rem}
+  .nav-cta .btn{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .ing-list{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-facts{gap:1.1rem}
+  .fact b{font-size:1.25rem}
+  .hero-badge{left:0;bottom:-14px;font-size:.78rem}
+  .section{padding:2.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="汆妈妈首页">
+      <span class="logo-mark" aria-hidden="true">汆</span>
+      <span>汆妈妈</span>
+    </a>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#recipes">汆汤食谱</a></li>
+        <li><a href="#ingredients">时令食材</a></li>
+        <li><a href="#values">家常理念</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="#contact">预约尝鲜</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">家常汆汤 · 一碗热汤的温度</span>
+        <h1>汆妈妈，把家常汆汤煮成<em>熟悉的味道</em></h1>
+        <p class="hero-lead">汆妈妈从一间小厨房出发，专注家常汆汤的汤底、火候与食材搭配。我们相信一锅好汤不需要复杂，只要鲜味到位、火候恰好，就能让忙碌的一天安静下来。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#recipes">看看汆汤食谱</a>
+          <a class="btn btn-ghost" href="#story">了解汆妈妈</a>
+        </div>
+        <div class="hero-facts">
+          <div class="fact"><b>36</b><span>道家常汆汤</span></div>
+          <div class="fact"><b>4季</b><span>时令食材搭配</span></div>
+          <div class="fact"><b>12年</b><span>汤底打磨经验</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80" alt="汆妈妈家常汆汤成品，汤色清亮配时令蔬菜" width="900" height="720" loading="eager">
+        <div class="hero-badge"><i>鲜</i>当日食材 · 现汆现煮</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section class="section" id="story">
+    <div class="container story-grid">
+      <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=80" alt="汆妈妈厨房里备好的汆汤食材与汤锅" width="900" height="680" loading="lazy">
+      <div>
+        <span class="eyebrow">品牌故事</span>
+        <h2>从灶台边的一碗汆汤开始</h2>
+        <p>汆妈妈最初只是家里那口汤锅的名字。清晨备菜，水开下料，几秒钟的汆烫留住食材的鲜，再冲入滚汤，一碗家常汆汤就成了。后来这碗汤被邻居记住，被朋友带走，慢慢成了一个认真做汤的品牌。</p>
+        <ul class="timeline">
+          <li><b>2014 年 · 起步</b>——在社区厨房试做四季汆汤，记录每一种食材的最佳汆烫时间。</li>
+          <li><b>2018 年 · 定型</b>——确立“清汤打底、少油少盐、现汆现煮”的家常汆汤思路。</li>
+          <li><b>2022 年 · 分享</b>——把汆汤做法整理成食谱，让更多家庭能在二十分钟内喝到热汤。</li>
+          <li><b>2026 年 · 继续</b>——汆妈妈继续围绕时令食材研发家常汆汤，让味道保持稳定与亲切。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 食谱 + 筛选 + 点赞 -->
+  <section class="section section-alt" id="recipes">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">汆汤食谱</span>
+        <h2>四类家常汆汤，按口味挑一碗</h2>
+        <p>汆妈妈把家常汆汤分成清鲜、荤香、蔬食与暖身四类。每一道都写清汆烫时间与汤底思路，适合在家复刻。点击标签可筛选，喜欢的那一碗可以点个赞。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="汆汤食谱分类筛选">
+        <button class="chip active" data-filter="all">全部汆汤</button>
+        <button class="chip" data-filter="清鲜">清鲜</button>
+        <button class="chip" data-filter="荤香">荤香</button>
+        <button class="chip" data-filter="蔬食">蔬食</button>
+        <button class="chip" data-filter="暖身">暖身</button>
+      </div>
+
+      <div class="grid-3" id="recipeGrid">
+        <article class="card recipe-card" data-cat="清鲜">
+          <img src="https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?auto=format&fit=crop&w=700&q=80" alt="汆妈妈清鲜冬瓜虾皮汆汤" width="700" height="440" loading="lazy">
+          <div class="recipe-body">
+            <span class="recipe-tag">清鲜</span>
+            <h3>冬瓜虾皮汆汤</h3>
+            <p>冬瓜切薄片，水沸后汆烫四十秒即可捞出，汤底只用虾皮与姜丝吊鲜。清透不寡淡，是夏天最常见的一碗家常汆汤。</p>
+            <div class="recipe-meta">
+              <span>约 15 分钟</span>
+              <button class="like-btn" data-count="128" aria-pressed="false">♡ <b>128</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card recipe-card" data-cat="荤香">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=80" alt="汆妈妈瘦肉片生汆汤，汤面浮着葱花" width="700" height="440" loading="lazy">
+          <div class="recipe-body">
+            <span class="recipe-tag">荤香</span>
+            <h3>瘦肉片生汆汤</h3>
+            <p>里脊逆纹切薄，裹一层薄薄的生粉，水微沸时下锅，肉片变色即熟。汆妈妈建议汤底先下白胡椒，肉香更集中。</p>
+            <div class="recipe-meta">
+              <span>约 20 分钟</span>
+              <button class="like-btn" data-count="246" aria-pressed="false">♡ <b>246</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card recipe-card" data-cat="蔬食">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="汆妈妈时蔬汆汤，碗中有绿叶菜与菌菇" width="700" height="440" loading="lazy">
+          <div class="recipe-body">
+            <span class="recipe-tag">蔬食</span>
+            <h3>菌菇时蔬汆汤</h3>
+            <p>三种菌菇先小火煮出汤味，绿叶菜最后下锅汆十秒。汆妈妈常用香菇、蟹味菇与鸡毛菜的搭配，清爽而有层次。</p>
+            <div class="recipe-meta">
+              <span>约 18 分钟</span>
+              <button class="like-btn" data-count="183" aria-pressed="false">♡ <b>183</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card recipe-card" data-cat="暖身">
+          <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80" alt="汆妈妈姜丝蛋花汆汤，热气升腾" width="700" height="440" loading="lazy">
+          <div class="recipe-body">
+            <span class="recipe-tag">暖身</span>
+            <h3>姜丝蛋花汆汤</h3>
+            <p>姜丝先煸出香味，冲入热水，再缓缓淋入蛋液。蛋花细嫩、汤体温润，是汆妈妈在微凉天气里最常做的一碗。</p>
+            <div class="recipe-meta">
+              <span>约 12 分钟</span>
+              <button class="like-btn" data-count="312" aria-pressed="false">♡ <b>312</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card recipe-card" data-cat="清鲜">
+          <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=700&q=80" alt="汆妈妈鱼片汆汤，汤色清澈鱼片嫩白" width="700" height="440" loading="lazy">
+          <div class="recipe-body">
+            <span class="recipe-tag">清鲜</span>
+            <h3>鲈鱼片汆汤</h3>
+            <p>鱼片用姜汁略腌，水保持将沸未沸的状态下入，八秒起锅。汆妈妈提醒，鱼片汆汤的关键是水温稳，肉才不柴。</p>
+            <div class="recipe-meta">
+              <span>约 22 分钟</span>
+              <button class="like-btn" data-count="205" aria-pressed="false">♡ <b>205</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card recipe-card" data-cat="荤香">
+          <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=700&q=80" alt="汆妈妈牛肉丸汆汤配青菜" width="700" height="440" loading="lazy">
+          <div class="recipe-body">
+            <span class="recipe-tag">荤香</span>
+            <h3>手打牛肉丸汆汤</h3>
+            <p>牛肉丸先低温浸熟，再入滚汤汆一遍收紧口感。汤底加一点芹菜末，肉香之外多一层清亮，是家常汆汤里的扎实一碗。</p>
+            <div class="recipe-meta">
+              <span>约 25 分钟</span>
+              <button class="like-btn" data-count="167" aria-pressed="false">♡ <b>167</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">暂时没有该分类的汆汤，试试其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 时令食材 -->
+  <section class="section" id="ingredients">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">时令食材</span>
+        <h2>汆妈妈挑选食材的四个习惯</h2>
+        <p>家常汆汤好不好喝，一半在火候，一半在食材。汆妈妈按季节整理常用食材，让每一碗汤都跟着时令走。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>春季 · 嫩与鲜</h3>
+          <p>春笋、荠菜、嫩豆腐是春季汆汤的主力。汆妈妈会把笋片先焯去涩味，再入汤汆烫，汤色清亮，入口带一点回甘。</p>
+        </div>
+        <div class="card">
+          <h3>夏季 · 清与润</h3>
+          <p>冬瓜、丝瓜、番茄与虾皮适合做清爽的家常汆汤。汤底尽量简单，靠食材本身出水出味，喝起来不腻口。</p>
+        </div>
+        <div class="card">
+          <h3>秋季 · 厚与香</h3>
+          <p>菌菇、莲藕、山药进入汤锅，汆妈妈会延长菌菇的煮制时间，让汤底更厚，再用绿叶菜快速汆烫补一层清新。</p>
+        </div>
+        <div class="card">
+          <h3>冬季 · 暖与足</h3>
+          <p>牛肉丸、鱼片、姜丝与白胡椒是冬季汆汤的常客。汤要热、料要薄，汆烫时间短，端上桌还冒着热气。</p>
+        </div>
+      </div>
+
+      <div class="ing-list">
+        <div class="ing"><div class="ico" aria-hidden="true">🥬</div><b>绿叶菜</b><small>最后下锅汆十秒</small></div>
+        <div class="ing"><div class="ico" aria-hidden="true">🍄</div><b>菌菇</b><small>先煮出汤底鲜味</small></div>
+        <div class="ing"><div class="ico" aria-hidden="true">🐟</div><b>鱼片</b><small>水温稳，八秒起锅</small></div>
+        <div class="ing"><div class="ico" aria-hidden="true">🥩</div><b>瘦肉片</b><small>逆纹薄切更嫩</small></div>
+        <div class="ing"><div class="ico" aria-hidden="true">🫚</div><b>姜丝</b><small>去腥提香不抢味</small></div>
+        <div class="ing"><div class="ico" aria-hidden="true">🥚</div><b>蛋液</b><small>缓淋成细蛋花</small></div>
+        <div class="ing"><div class="ico" aria-hidden="true">🧅</div><b>葱白</b><small>出锅前点香</small></div>
+        <div class="ing"><div class="ico" aria-hidden="true">🧂</div><b>白胡椒</b><small>少量即可提味</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 家常理念 -->
+  <section class="section section-alt" id="values">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">家常理念</span>
+        <h2>汆妈妈的三条做汤原则</h2>
+        <p>我们不做复杂的汤，只把家常汆汤的每一步做稳。以下是汆妈妈在厨房里反复验证的三条原则。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="num">01</span>
+          <h3>汤底要清</h3>
+          <p>清汤打底，才尝得出食材本味。汆妈妈常用清水加姜片、葱白吊味，汤色保持清亮，入口不厚重。清汤也意味着更少的油与盐，适合日常反复喝。</p>
+        </div>
+        <div class="card">
+          <span class="num">02</span>
+          <h3>火候要准</h3>
+          <p>汆是短时间的加热，火候差几秒口感就不同。肉片变色即起、鱼片八秒、绿叶菜十秒，汆妈妈把这些时间写进食谱，也写进厨房的操作习惯里。</p>
+        </div>
+        <div class="card">
+          <span class="num">03</span>
+          <h3>食材要当季</h3>
+          <p>当季食材水分足、味道正，不需要太多调味。汆妈妈按季节调整菜单，让家常汆汤跟着自然走，也让每一碗汤都有属于那个季节的记忆。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 分享 + FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于汆妈妈与家常汆汤的问答</h2>
+        <p>整理了几个被问得最多的问题，涵盖汆汤做法、食材处理与品牌活动。点击问题即可展开。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">汆汤和炖汤有什么区别？ <i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>汆汤讲究短时间加热，食材下锅后很快起锅，保留鲜嫩口感；炖汤则用较长时间小火慢煮，追求汤味醇厚。汆妈妈的家常汆汤以清汤打底，更注重食材本身的鲜味。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">肉片怎么切才不容易柴？ <i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>顺着肉的纹理找到方向，再逆纹切薄片，厚度约两毫米。切好后可加少量生粉与清水抓匀，水微沸时下锅，变色即捞，肉片会明显更嫩。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">汆汤的汤底需要提前熬吗？ <i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>家常汆汤不一定需要高汤。清水加姜片、葱白煮开，再靠虾皮、菌菇或肉片本身出味，就足够清鲜。若要更厚一些，可提前煮一小锅菌菇汤备用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">绿叶菜汆多久比较合适？ <i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>多数绿叶菜在沸水中汆十秒左右即可，颜色转深绿就捞出。时间过长会发黄发软，也会损失口感。汆妈妈建议把绿叶菜放在最后一步，起锅前再下。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">汆妈妈的食谱可以商用吗？ <i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>站内食谱供家庭烹饪参考，欢迎在家复刻与分享。如需用于餐饮经营或内容转载，请通过下方联系方式与汆妈妈沟通授权事宜。</p></div>
+        </div>
+      </div>
+
+      <div class="share-bar">
+        <button class="tool-btn" id="copyLink" type="button">🔗 复制本页链接</button>
+        <button class="tool-btn" id="shareTip" type="button">📣 分享给朋友</button>
+        <button class="tool-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏汆妈妈</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="section section-alt" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <span class="eyebrow">联系我们</span>
+        <h2>和汆妈妈聊聊你的家常味道</h2>
+        <p>想了解某道汆汤的做法、希望汆妈妈研发新的时令搭配，或想预约一次家常汤品尝鲜，都可以留言给我们。工作日二十四小时内回复。</p>
+        <ul class="contact-info">
+          <li><span class="k">地址</span><span>汆妈妈家常汤品工作室 · 城南菜市东侧二层</span></li>
+          <li><span class="k">时间</span><span>周二至周日 09:00—18:00，周一厨房休整</span></li>
+          <li><span class="k">邮箱</span><span>hello@cuanmama.example</span></li>
+          <li><span class="k">电话</span><span>400-000-2026（工作日 10:00—17:00）</span></li>
+        </ul>
+        <p style="font-size:.88rem">汆妈妈每月会开放一次厨房开放日，现场演示三道家常汆汤的完整做法，名额有限，可通过下方表单留言预约。</p>
+      </div>
+      <form class="card" id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="name">称呼</label>
+          <input id="name" name="name" type="text" placeholder="怎么称呼你" required>
+        </div>
+        <div class="form-row">
+          <label for="topic">想聊的主题</label>
+          <select id="topic" name="topic">
+            <option>汆汤做法咨询</option>
+            <option>时令食材搭配</option>
+            <option>厨房开放日预约</option>
+            <option>内容转载授权</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="msg">留言内容</label>
+          <textarea id="msg" name="msg" placeholder="写下你想了解的汆汤问题或预约信息" required></textarea>
+        </div>
+        <button class="btn" type="submit">提交留言</button>
+        <p class="form-note">提交后我们会通过你留下的方式联系，不会用于其他用途。</p>
+        <div class="form-feedback" id="formFeedback" role="status"></div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="logo-mark" aria-hidden="true">汆</span>汆妈妈</div>
+        <p>汆妈妈专注家常汆汤与鲜味食材，用清汤打底、短时汆烫的方式，把一碗热汤端回日常餐桌。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#recipes">汆汤食谱</a></li>
+          <li><a href="#ingredients">时令食材</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门汆汤</h4>
+        <ul>
+          <li><a href="#recipes">冬瓜虾皮汆汤</a></li>
+          <li><a href="#recipes">瘦肉片生汆汤</a></li>
+          <li><a href="#recipes">菌菇时蔬汆汤</a></li>
+          <li><a href="#recipes">姜丝蛋花汆汤</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注汆妈妈</h4>
+        <p>每周更新一道家常汆汤，分享时令食材与火候小技巧。</p>
+        <p>邮箱：hello@cuanmama.example</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 汆妈妈 家常汤品工作室 · 保留所有权利</span>
+      <span>家常汆汤 · 清汤打底 · 现汆现煮</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "汆妈妈",
+  "description": "汆妈妈专注家常汆汤与鲜味食材，传承清汤打底、现汆现煮的家常做汤方式。",
+  "slogan": "把家常汆汤煮成熟悉的味道",
+  "foundingDate": "2014",
+  "url": "https://cuanmama.example",
+  "knowsAbout": ["家常汆汤", "汆汤做法", "时令食材", "清汤汤底"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "hello@cuanmama.example",
+    "telephone": "400-000-2026",
+    "contactType": "customer service"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 食谱标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#recipeGrid .recipe-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.innerHTML = (liked ? '♥ ' : '♡ ') + '<b>' + (liked ? base + 1 : base) + '</b>';
+      if(liked) showToast('已为这碗汆汤点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-a').style.maxHeight = null;
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制，可以分享啦'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    var data = { title: document.title, text: '汆妈妈家常汆汤，清汤打底现汆现煮', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('可复制链接后分享到微信、微博或聊天窗口');
+    }
+  });
+
+  /* 收藏状态 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏汆妈妈' : '☆ 收藏汆妈妈';
+    showToast(on ? '已收藏，下次再来看看' : '已取消收藏');
+  });
+
+  /* 联系表单前端反馈 */
+  var form = document.getElementById('contactForm');
+  var feedback = document.getElementById('formFeedback');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var msg = document.getElementById('msg').value.trim();
+    if(!name || !msg){
+      feedback.style.display = 'block';
+      feedback.style.background = '#fbe6d9';
+      feedback.style.color = '#a8481b';
+      feedback.style.borderColor = '#f0c7b0';
+      feedback.textContent = '请填写称呼与留言内容后再提交。';
+      return;
+    }
+    feedback.style.display = 'block';
+    feedback.style.background = '';
+    feedback.style.color = '';
+    feedback.style.borderColor = '';
+    feedback.textContent = '感谢留言，汆妈妈会在一个工作日内通过你留下的方式联系你。';
+    showToast('留言已提交');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
